@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/essentialism-preprint/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/essentialism-preprint)
+
 # essentialism preprint
 
 Source, data and measurement code for "essentialism: An On-Chain Generative Work That Forgets Two Photographs" (Benjamin Meadows, October 2026).
